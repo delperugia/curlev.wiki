@@ -1,6 +1,7 @@
 ## Questions
  - should the user callback invoked before releasing the join()?
  - should received header keys be lowercased?
+ - should unknown authorization and option keys be ignored or not?
 
 ## Possible new functionalities
 
