@@ -1,9 +1,12 @@
-# Possible new functions
+## Questions
+ - should the user callback invoked before releasing the join()?
 
-## Rate limiting
+## Possible new functionalities
+
+### Rate limiting
 Using the CURLOPT_MAX_RECV_SPEED_LARGE and CURLOPT_MAX_SEND_SPEED_LARGE options.
 
-## Retry logic
+### Retry logic
 When a request terminates with:
  - CURLE_COULDNT_CONNECT
  - CURLE_COULDNT_RESOLVE_HOST
@@ -13,14 +16,13 @@ When a request terminates with:
  - an HTTP error 5xx
 retry once after an asynchronous delay.
 
-## Protocols
+### Protocols
 FTP, FTPS, SCP, SFTP, SMTP, SMTPS...
 
-## JSON helpers
+### JSON helpers
 Which one? Offer several generic helpers?
 
-## VCPKG
+### VCPKG
 
-## Streaming support
 
 
