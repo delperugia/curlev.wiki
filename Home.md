@@ -1,5 +1,6 @@
 ## Questions
  - should the user callback invoked before releasing the join()?
+ - should received header keys be lowercased?
 
 ## Possible new functionalities
 
