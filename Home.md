@@ -1,6 +1,3 @@
-## Questions
- - should unknown authorization and option keys be ignored or not?
-
 ## Possible new functionalities
 
 ### Rate limiting
