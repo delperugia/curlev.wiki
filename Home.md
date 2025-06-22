@@ -1,5 +1,4 @@
 ## Questions
- - should the user callback invoked before releasing the join()?
  - should unknown authorization and option keys be ignored or not?
 
 ## Possible new functionalities
