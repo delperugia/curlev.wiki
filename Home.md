@@ -1,10 +1,5 @@
 ## Future
 
-### Future
-Add a `launch()` method to HTTP, returning a `std::future`. This method
-calls `start()` with callback set to `HTTP::launch_cb()`. `HTTP::launch_cb()`
-creates an object with code and responses, and do `set_value` on the promise.
-
 ### Rate limiting
 Using the CURLOPT_MAX_RECV_SPEED_LARGE and CURLOPT_MAX_SEND_SPEED_LARGE options.
 
