@@ -18,6 +18,7 @@ FTP, FTPS, SCP, SFTP, SMTP, SMTPS...
 
 ### JSON helpers
 Which one? Offer several generic helpers?
+nlohmann/json and RapidJSON because they are header only, have parser and serializer, and are widely used.
 
 ### VCPKG
 
