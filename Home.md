@@ -10,5 +10,8 @@ FTP, FTPS, SCP, SFTP...
 
 ### VCPKG
 
+### Coverage tests are for certificate related functions
+
+
 
 
